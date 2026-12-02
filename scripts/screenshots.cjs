@@ -24,7 +24,7 @@ fs.mkdirSync(out, { recursive: true });
   await p.goto(URL);
   await p.setInputFiles('input[type=file]', save);
   await p.waitForSelector('#tabs', { timeout: 120000 });
-  await p.waitForTimeout(12000); // nomes, fotos e escudos
+  await p.waitForTimeout(30000); // nomes, fotos e escudos
 
   await shot('inicio', { full: true, wait: 500, clip: { x: 0, y: 0, width: 1440, height: 1900 } });
 
@@ -34,8 +34,8 @@ fs.mkdirSync(out, { recursive: true });
 
   await tab('Elenco'); await shot('elenco');
   // Página do jogador: primeiro jogador clicável do elenco
-  await p.locator('main tbody tr').first().click().catch(() => {});
-  await shot('jogador', { full: true, clip: { x: 0, y: 0, width: 1440, height: 1500 } });
+  await p.locator('main tbody [role=link]').first().click().catch(() => {});
+  await shot('jogador');
   await p.keyboard.press('Escape'); await p.waitForTimeout(800);
 
   await tab('Base'); await shot('base');
