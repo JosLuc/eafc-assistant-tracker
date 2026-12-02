@@ -235,7 +235,7 @@ Como pausar, voltar e mostrar a alguém: [`docs/ligar-desligar.md`](docs/ligar-d
 
 ## Screenshots
 
-Capturadas com um save real de carreira do **Pisa** (Serie B italiana, temporada 26/27), rodando o app localmente.
+Capturadas com um save real de carreira do **Bologna** (Serie A, temporada 26/27, dezembro de 2026), rodando o app localmente.
 
 | Início | Calendário ("Ver tudo") |
 |---|---|
